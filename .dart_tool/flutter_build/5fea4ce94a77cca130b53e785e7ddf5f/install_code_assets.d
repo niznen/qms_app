@@ -1,0 +1,1 @@
+ /Users/nizarabubaker/Projects/qms_student/.dart_tool/flutter_build/5fea4ce94a77cca130b53e785e7ddf5f/native_assets.json: 
